@@ -1,0 +1,12 @@
+.idea/
+repo_git/
+
+*.zip
+*.rar
+*.7z
+
+*.log
+*.tmp
+
+vendor/
+node_modules/

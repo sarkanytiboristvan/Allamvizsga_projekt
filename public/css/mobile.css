@@ -1,0 +1,352 @@
+/* Főoldal*/
+@media (max-width: 768px) {
+    .hero {
+        height: auto;
+        min-height: 85vh;
+        width: 100%;
+        max-width: 100%;
+        overflow-x: clip;
+        padding-top: 110px;
+        padding-bottom: 3rem;
+        box-sizing: border-box;
+        display: flex;
+        align-items: center;
+    }
+
+    .hero::before {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        background-size: cover;
+        background-position: center center;
+        background-repeat: no-repeat;
+    }
+
+    .hero-content {
+        width: 100%;
+        max-width: 100%;
+        padding: 1.5rem 1.5rem 2.5rem;
+        box-sizing: border-box;
+    }
+
+    .hero h1 {
+        font-size: clamp(2rem, 8vw, 2.5rem);
+        line-height: 1.2;
+        margin-bottom: 0.8rem;
+        word-wrap: break-word;
+    }
+
+    .hero p {
+        font-size: 1.1rem;
+        line-height: 1.5;
+        margin-bottom: 1.5rem;
+    }
+
+    .cta-button {
+        font-size: 1.15rem;
+        padding: 0.85rem 1.8rem;
+        border-radius: 999px;
+        margin-top: 1rem;
+        display: inline-block;
+    }
+
+    .hero-search-label {
+        font-size: 1rem;
+        margin-bottom: 0.6rem;
+    }
+
+    .hero-search-row {
+        min-height: 3.5rem;
+        padding: 0.4rem 0.5rem 0.4rem 1.2rem;
+    }
+
+    .hero-search-row input {
+        font-size: 1.05rem;
+    }
+
+    .hero-search-btn {
+        font-size: 0.9rem;
+        padding: 0.55rem 1rem;
+        min-height: 2.5rem;
+    }
+
+    /* Sport szekció */
+    #sports .container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+        box-sizing: border-box;
+    }
+
+    .sports-grid {
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+        margin-top: 1.5rem;
+    }
+
+    .sport-card img {
+        height: 220px;
+    }
+
+    #sports h2 {
+        font-size: 1.65rem;
+        margin-bottom: 1.5rem;
+        padding: 0 0.25rem;
+    }
+
+    .sport-card h3 {
+        font-size: 1.2rem;
+    }
+
+    .sport-card p {
+        font-size: 0.95rem;
+    }
+
+    /* Egyedi funkciók */
+    .carousel-features-section {
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    .carousel-features-section .container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    .carousel-features-section .section-title h2 {
+        font-size: 1.65rem;
+    }
+
+    .carousel-features-section .section-title h3 {
+        font-size: 1rem;
+        line-height: 1.4;
+    }
+
+    .carousel-wrapper {
+        padding-left: 0;
+        padding-right: 0;
+        max-width: 100%;
+    }
+
+    .carousel-track {
+        display: flex;
+        flex-direction: column;
+        flex-wrap: nowrap;
+        align-items: stretch;
+        gap: 1.25rem;
+        padding: 12px 0 20px;
+    }
+
+    .carousel-card {
+        flex: 0 0 auto;
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+    }
+
+    .carousel-image {
+        height: 200px;
+    }
+
+    .carousel-content {
+        padding: 1rem 1rem 1.25rem;
+    }
+
+    .carousel-content h4 {
+        font-size: 1rem;
+        letter-spacing: 0.02em;
+    }
+
+    .carousel-content p {
+        font-size: 0.9rem;
+    }
+
+    /* Felhívás */
+    .cta {
+        padding: 2.5rem 1rem;
+    }
+
+    .cta .container {
+        margin-left: 0;
+        margin-right: 0;
+        max-width: 100%;
+    }
+
+    .cta h2 {
+        font-size: 1.65rem;
+    }
+
+    .cta p {
+        font-size: 1rem;
+    }
+
+    .btn-register {
+        font-size: 1.05rem;
+        padding: 0.9rem 1.75rem;
+    }
+
+    .miert-tartalom {
+        flex-direction: column;
+    }
+
+    .miert-jobb {
+        width: 100%;
+        min-height: 250px;
+    }
+
+    .miert-bal h2 {
+        font-size: 1.65rem;
+    }
+
+    .miert-lista li {
+        font-size: 1rem;
+    }
+
+    .projekt {
+        padding: 2rem 1rem;
+    }
+
+    .projekt-bemutatas {
+        padding: 2rem 1.5rem;
+    }
+
+    .projekt-bemutatas h1 {
+        font-size: 2rem;
+    }
+
+    .projekt-bemutatas h2 {
+        font-size: 1.5rem;
+    }
+
+    .projekt-bemutatas p {
+        font-size: 1rem;
+        padding: 0;
+    }
+}
+
+/* Táblagép */
+@media (min-width: 769px) and (max-width: 1200px) {
+    #sports .container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+        box-sizing: border-box;
+    }
+
+    .sports-grid {
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+        gap: 1.5rem;
+    }
+
+    .carousel-features-section .container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+        box-sizing: border-box;
+    }
+
+    /* Egyedi funkciók */
+    .carousel-features-section .carousel-track {
+        display: flex;
+        flex-direction: column;
+        flex-wrap: nowrap;
+        align-items: stretch;
+        gap: 1.25rem;
+    }
+
+    .carousel-features-section .carousel-card {
+        flex: 0 0 auto;
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+    }
+}
+
+@media (max-width: 1200px) {
+    nav ul {
+        gap: 0.3rem;
+    }
+
+    nav ul li a {
+        font-size: 12px;
+        padding: 3px 6px;
+    }
+}
+
+/* Körhinta */
+@media (max-width: 1100px) {
+    .nav-container {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-menu {
+        flex-wrap: wrap;
+    }
+
+    .logo {
+        height: 35px;
+    }
+
+    .carousel-track {
+        flex-wrap: wrap;
+    }
+
+    .carousel-card {
+        flex: 1 1 100%;
+        max-width: 100%;
+        min-width: 0;
+    }
+
+    /* Főoldal egyedi funkciók */
+    .carousel-features-section .carousel-track {
+        flex-direction: column;
+        flex-wrap: nowrap;
+    }
+
+    .carousel-features-section .carousel-card {
+        flex: 0 0 auto;
+        width: 100%;
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 992px) {
+    nav .container {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.5rem;
+        padding: 1rem;
+    }
+
+    nav ul {
+        order: 3;
+        flex-basis: 100%;
+        justify-content: center;
+        margin: 0.5rem 0 0 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .hero-site-search {
+        max-width: 100%;
+    }
+
+    .hero-search-row {
+        flex-wrap: wrap;
+        padding: 0.45rem 0.5rem 0.45rem 0.85rem;
+        min-height: unset;
+        border-radius: 1.1rem;
+    }
+
+    .hero-search-row input {
+        font-size: 0.85rem;
+        flex: 1 1 160px;
+    }
+
+    .hero-search-btn {
+        width: 100%;
+        margin-top: 0.12rem;
+        min-height: 2.45rem;
+        padding: 0.55rem 0.9rem;
+        font-size: 0.88rem;
+    }
+}

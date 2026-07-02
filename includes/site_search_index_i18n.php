@@ -1,0 +1,118 @@
+<?php
+return [
+    [
+        'path' => '/index.php#sports',
+        'HU' => ['title' => 'Főoldal - sportkártyák', 'desc' => 'Gyors linkek: konditerem, uszoda, street workout és több.', 'keywords' => 'főoldal kezdőlap áttekintés kártyák sportok'],
+        'RO' => ['title' => 'Pagina principală - carduri sportive', 'desc' => 'Linkuri rapide: sală, bazin, street workout și altele.', 'keywords' => 'pagina principala acasa sporturi carduri sala bazin'],
+        'EN' => ['title' => 'Home - sport cards', 'desc' => 'Quick links: gym, swimming pool, street workout and more.', 'keywords' => 'home overview sports cards gym pool'],
+    ],
+    [
+        'path' => '/Konditermek/konditermek.php',
+        'HU' => ['title' => 'Konditermek', 'desc' => 'Edzőtermek Csíkszeredában, keresés és szűrők.', 'keywords' => 'kondi konditerem súlyzó gym fitness erősítés edzőterem'],
+        'RO' => ['title' => 'Săli de fitness', 'desc' => 'Săli de fitness în Miercurea Ciuc, cu căutare și filtre.', 'keywords' => 'sala fitness gantere antrenament forta'],
+        'EN' => ['title' => 'Gyms', 'desc' => 'Gyms in Miercurea Ciuc with search and filters.', 'keywords' => 'gym fitness dumbbell strength workout'],
+    ],
+    [
+        'path' => '/streetworkout/streetworkout.php',
+        'HU' => ['title' => 'Street workout', 'desc' => 'Szabadtéri workout parkok és saját testsúlyos edzés.', 'keywords' => 'street workout calisthenics húzódzkodó park'],
+        'RO' => ['title' => 'Street workout', 'desc' => 'Parcuri outdoor și antrenamente cu greutatea corpului.', 'keywords' => 'street workout calisthenics parc tractiuni greutate corporala'],
+        'EN' => ['title' => 'Street workout', 'desc' => 'Outdoor workout parks and bodyweight training.', 'keywords' => 'street workout calisthenics pull up park bodyweight'],
+    ],
+    [
+        'path' => '/kuzdosportok/kuzdosportok.php',
+        'HU' => ['title' => 'Küzdősportok', 'desc' => 'Boksz, MMA, karate és más harcművészetek.', 'keywords' => 'mma boksz karate judo harcművészet küzdősport'],
+        'RO' => ['title' => 'Arte marțiale', 'desc' => 'Box, MMA, karate și alte arte marțiale.', 'keywords' => 'box mma karate judo arte martiale lupta'],
+        'EN' => ['title' => 'Martial arts', 'desc' => 'Boxing, MMA, karate and other martial arts.', 'keywords' => 'boxing mma karate judo martial arts fight'],
+    ],
+    [
+        'path' => '/run/run.php',
+        'HU' => ['title' => 'Futás', 'desc' => 'Futópályák, tippek és futással kapcsolatos tartalmak.', 'keywords' => 'futás futópálya kocogás jogging'],
+        'RO' => ['title' => 'Alergare', 'desc' => 'Piste de alergare, sfaturi și conținut pentru alergători.', 'keywords' => 'alergare pista jogging alergatori'],
+        'EN' => ['title' => 'Running', 'desc' => 'Running tracks, tips and running-related content.', 'keywords' => 'running track jogging runner'],
+    ],
+    [
+        'path' => '/pilates/pilates.php',
+        'HU' => ['title' => 'Pilates és jóga', 'desc' => 'Pilates, jóga, nyújtás és alacsony intenzitású mozgásformák.', 'keywords' => 'pilates jóga yoga nyújtás mobilitás'],
+        'RO' => ['title' => 'Pilates și yoga', 'desc' => 'Pilates, yoga, stretching și mișcare de intensitate redusă.', 'keywords' => 'pilates yoga stretching mobilitate'],
+        'EN' => ['title' => 'Pilates and yoga', 'desc' => 'Pilates, yoga, stretching and low-intensity movement.', 'keywords' => 'pilates yoga stretching mobility'],
+    ],
+    [
+        'path' => 'https://visitharghita.com/hu/places/csiki-csobbano',
+        'external' => true,
+        'HU' => ['title' => 'Csíki Csobbanó - uszoda', 'desc' => 'Fedett uszoda és wellness információs oldal.', 'keywords' => 'úszás uszoda wellness medence csobbanó'],
+        'RO' => ['title' => 'Csíki Csobbanó - bazin', 'desc' => 'Pagină informativă pentru bazin acoperit și wellness.', 'keywords' => 'inot bazin piscina wellness csiki csobbano'],
+        'EN' => ['title' => 'Csíki Csobbanó - swimming pool', 'desc' => 'Indoor swimming pool and wellness information page.', 'keywords' => 'swimming pool wellness indoor csiki csobbano'],
+    ],
+    [
+        'path' => '/FitMap.php',
+        'HU' => ['title' => 'FitMap - sporttérkép', 'desc' => 'GPS-alapú sporthelyszínek a térképen.', 'keywords' => 'térkép helyszín létesítmény fitmap gps'],
+        'RO' => ['title' => 'FitMap - hartă sportivă', 'desc' => 'Locații sportive pe hartă, bazate pe GPS.', 'keywords' => 'harta sportiva locatie facilitati gps fitmap'],
+        'EN' => ['title' => 'FitMap - sports map', 'desc' => 'GPS-based sports locations on the map.', 'keywords' => 'map sports location facility gps fitmap'],
+    ],
+    [
+        'path' => '/Esemenyek.php',
+        'HU' => ['title' => 'Sportesemények', 'desc' => 'Közelgő események, versenyek és sportprogramok.', 'keywords' => 'esemény verseny program naptár rendezvény'],
+        'RO' => ['title' => 'Evenimente sportive', 'desc' => 'Evenimente, competiții și programe sportive viitoare.', 'keywords' => 'eveniment competitie program calendar sportiv'],
+        'EN' => ['title' => 'Sports events', 'desc' => 'Upcoming events, competitions and sports programs.', 'keywords' => 'event competition program calendar sports'],
+    ],
+    [
+        'path' => '/Edzes_anatomia.php',
+        'HU' => ['title' => 'Edzés és anatómia', 'desc' => 'Izomcsoportok, gyakorlatok és anatómiai áttekintés.', 'keywords' => 'izom anatómia mell bicepsz comb has edzés'],
+        'RO' => ['title' => 'Antrenament și anatomie', 'desc' => 'Grupuri musculare, exerciții și prezentare anatomică.', 'keywords' => 'muschi anatomie piept biceps coapse abdomen antrenament'],
+        'EN' => ['title' => 'Training and anatomy', 'desc' => 'Muscle groups, exercises and anatomy overview.', 'keywords' => 'muscle anatomy chest biceps legs abs training'],
+    ],
+    [
+        'path' => '/Edzestervek.php',
+        'HU' => ['title' => 'Edzéstervek', 'desc' => 'Személyre szabott edzésterv generálás.', 'keywords' => 'edzésterv terv program kezdő haladó generátor'],
+        'RO' => ['title' => 'Planuri de antrenament', 'desc' => 'Generare de planuri de antrenament personalizate.', 'keywords' => 'plan antrenament program incepator avansat generator'],
+        'EN' => ['title' => 'Workout plans', 'desc' => 'Personalized workout plan generator.', 'keywords' => 'workout plan program beginner advanced generator'],
+    ],
+    [
+        'path' => '/Edzesnaplo/Edzesnaplo.php',
+        'HU' => ['title' => 'Edzésnapló', 'desc' => 'Edzések és kalóriák követése bejelentkezés után.', 'keywords' => 'edzésnapló napló követés kalória edzés'],
+        'RO' => ['title' => 'Jurnal de antrenament', 'desc' => 'Urmărirea antrenamentelor și caloriilor după autentificare.', 'keywords' => 'jurnal antrenament urmarire calorii'],
+        'EN' => ['title' => 'Workout diary', 'desc' => 'Track workouts and calories after login.', 'keywords' => 'workout diary tracking calories log'],
+    ],
+    [
+        'path' => '/Kal.php',
+        'HU' => ['title' => 'Kalóriaszámláló', 'desc' => 'Kalória- és tápanyagkövetés.', 'keywords' => 'kalória kcal diéta tápanyag makró'],
+        'RO' => ['title' => 'Calculator de calorii', 'desc' => 'Urmărirea caloriilor și nutrienților.', 'keywords' => 'calorii kcal dieta nutrienti macro'],
+        'EN' => ['title' => 'Calorie counter', 'desc' => 'Track calories and nutrients.', 'keywords' => 'calorie kcal diet nutrients macros'],
+    ],
+    [
+        'path' => '/Taplalek_kiegeszitok.php',
+        'HU' => ['title' => 'Táplálékkiegészítők', 'desc' => 'Fehérje, kreatin, vitaminok és egyéb kiegészítők áttekintése.', 'keywords' => 'táplálékkiegészítő protein fehérje kreatin vitamin'],
+        'RO' => ['title' => 'Suplimente alimentare', 'desc' => 'Prezentare pentru proteine, creatină, vitamine și alte suplimente.', 'keywords' => 'suplimente proteina creatina vitamine'],
+        'EN' => ['title' => 'Supplements', 'desc' => 'Overview of protein, creatine, vitamins and other supplements.', 'keywords' => 'supplements protein creatine vitamins'],
+    ],
+    [
+        'path' => '/Kozossegi_hub.php',
+        'HU' => ['title' => 'Közösségi Hub', 'desc' => 'Közösségi oldal, kihívások és blogbejegyzések egy helyen.', 'keywords' => 'közösség sporttárs kihívás verseny cikk blog olvasás'],
+        'RO' => ['title' => 'Hub comunitar', 'desc' => 'Comunitate, provocări și articole de blog într-un singur loc.', 'keywords' => 'comunitate provocare partener sportiv blog articol'],
+        'EN' => ['title' => 'Community Hub', 'desc' => 'Community page, challenges and blog posts in one place.', 'keywords' => 'community challenge training partner blog article'],
+    ],
+    [
+        'path' => '/Kapcsolatok.php',
+        'HU' => ['title' => 'Kapcsolat', 'desc' => 'Elérhetőségek, közösségi linkek és gyakori kérdések.', 'keywords' => 'kapcsolat email telefon közösségi gyakori kérdések'],
+        'RO' => ['title' => 'Contact', 'desc' => 'Date de contact, linkuri sociale și întrebări frecvente.', 'keywords' => 'contact email telefon social întrebări frecvente'],
+        'EN' => ['title' => 'Contact', 'desc' => 'Contact details, social links and frequently asked questions.', 'keywords' => 'contact email phone social frequently asked questions'],
+    ],
+    [
+        'path' => '/auth/Login.php',
+        'HU' => ['title' => 'Bejelentkezés', 'desc' => 'Belépés regisztrált felhasználóknak.', 'keywords' => 'login belépés bejelentkezés fiók'],
+        'RO' => ['title' => 'Autentificare', 'desc' => 'Intrare pentru utilizatorii înregistrați.', 'keywords' => 'login autentificare cont intrare'],
+        'EN' => ['title' => 'Login', 'desc' => 'Sign in for registered users.', 'keywords' => 'login sign in account'],
+    ],
+    [
+        'path' => '/auth/Register.php',
+        'HU' => ['title' => 'Regisztráció', 'desc' => 'Új fiók létrehozása.', 'keywords' => 'regisztráció regisztrálj fiók új felhasználó'],
+        'RO' => ['title' => 'Înregistrare', 'desc' => 'Crearea unui cont nou.', 'keywords' => 'inregistrare cont nou utilizator'],
+        'EN' => ['title' => 'Registration', 'desc' => 'Create a new account.', 'keywords' => 'register registration account new user'],
+    ],
+    [
+        'path' => '/Szakemberek.php',
+        'HU' => ['title' => 'Szakemberek', 'desc' => 'Személyi edzők, masszőrök, csontkovácsok, gyógytornászok, dietetikusok és sportorvosok.', 'keywords' => 'szakember edző masszőr csontkovács gyógytornász dietetikus sportorvos jóga pilates'],
+        'RO' => ['title' => 'Specialiști', 'desc' => 'Antrenori personali, maseuri, chiropracticieni, fizioterapeuți, dieteticieni și medici sportivi.', 'keywords' => 'specialist antrenor maseur chiropractician fizioterapeut dietetician medic sportiv yoga pilates'],
+        'EN' => ['title' => 'Experts', 'desc' => 'Personal trainers, massage therapists, chiropractors, physiotherapists, dietitians and sports doctors.', 'keywords' => 'expert trainer massage chiropractor physiotherapist dietitian sports doctor yoga pilates'],
+    ],
+];

@@ -1,0 +1,452 @@
+:root {
+    --primary-blue: #2563eb;
+    --dark-blue: #173aaf;
+    --light-blue: #60a5fa;
+    --primary-purple: #7c3aed;
+    --dark-purple: #5b21b6;
+    --light-purple: #a78bfa;
+    --gradient-2: linear-gradient(135deg, #2563eb 0%, #7c3aed 100%);
+    --gradient-3: linear-gradient(135deg, #1800ad 0%, #5b21b6 100%);
+    --text-dark: #1f2937;
+    --text-muted: #6b7280;
+    --border: #e5e7eb;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background: #fff;
+    color: var(--text-dark);
+    line-height: 1.8;
+    font-size: 1rem;
+    overflow-x: hidden;
+}
+
+.breadcrumb a {
+    color: var(--primary-purple);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color .2s;
+}
+.breadcrumb a:hover { color: var(--dark-purple); }
+.breadcrumb span { margin: 0 .5rem; }
+
+/* Fő szakasz */
+.muscle-hero {
+    margin: 60px auto 0;
+    background: var(--gradient-3);
+    padding: 60px 40px;
+    display: grid;
+    grid-template-columns: 1fr 420px;
+    gap: 3rem;
+    align-items: center;
+    width: 100%;
+    box-sizing: border-box;
+}
+.muscle-hero-text h1 {
+    font-size: 3.2rem;
+    color: #fff;
+    font-weight: 700;
+    line-height: 1.15;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 8px rgba(0,0,0,.2);
+}
+.muscle-hero-text p {
+    font-size: 1.15rem;
+    color: rgba(255,255,255,.9);
+    max-width: 540px;
+    margin-bottom: 2rem;
+    line-height: 1.7;
+}
+.hero-stats {
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+.hero-stat {
+    background: rgba(255,255,255,.15);
+    border: 1px solid rgba(255,255,255,.25);
+    border-radius: 12px;
+    padding: .9rem 1.4rem;
+    backdrop-filter: blur(8px);
+    text-align: center;
+    min-width: 110px;
+}
+.hero-stat .stat-value {
+    font-size: 1.7rem;
+    font-weight: 700;
+    color: #fff;
+    display: block;
+    line-height: 1.2;
+}
+.hero-stat .stat-label {
+    font-size: .78rem;
+    color: rgba(255,255,255,.75);
+    text-transform: uppercase;
+    letter-spacing: .06em;
+}
+.muscle-hero-img {
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 20px 50px rgba(0,0,0,.35);
+    aspect-ratio: 4/3;
+    background: rgba(255,255,255,.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.muscle-hero-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.muscle-hero-img .img-placeholder {
+    color: rgba(255,255,255,.4);
+    text-align: center;
+}
+.muscle-hero-img .img-placeholder i { font-size: 4rem; }
+.muscle-hero-img .img-placeholder p { font-size: .85rem; margin-top: .5rem; }
+
+/* Fő konténer */
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 50px 40px 80px;
+}
+
+/* Szakaszcímek */
+h2.sec {
+    font-size: 1.85rem;
+    color: var(--dark-purple);
+    font-weight: 700;
+    margin: 3.5rem 0 1.4rem;
+    padding-bottom: .5rem;
+    border-bottom: 3px solid var(--light-purple);
+}
+
+/* Szöveges tartalom */
+p.prose {
+    font-size: 1.05rem;
+    line-height: 1.85;
+    color: var(--text-dark);
+    margin-bottom: 1.4rem;
+}
+p.prose strong { color: var(--dark-purple); }
+
+/* Anatómiai osztott rész (kép + szöveg) */
+.anatomy-split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: start;
+    margin: 2rem 0 3rem;
+}
+.anatomy-img-wrap {
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 28px rgba(124,58,237,.18);
+    aspect-ratio: 1 / 1;
+    background: linear-gradient(135deg, rgba(124,58,237,.08), rgba(37,99,235,.08));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.anatomy-img-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.anatomy-img-wrap .img-placeholder {
+    text-align: center;
+    color: var(--light-purple);
+    opacity: .6;
+}
+.anatomy-img-wrap .img-placeholder i { font-size: 3.5rem; }
+.anatomy-img-wrap .img-placeholder p { font-size: .8rem; margin-top: .5rem; }
+.anatomy-text { padding-top: .5rem; }
+
+/* Kiemelt ténydoboz */
+.fact-box {
+    background: linear-gradient(135deg, rgba(37,99,235,.07), rgba(124,58,237,.07));
+    border-left: 5px solid var(--primary-purple);
+    border-radius: 0 14px 14px 0;
+    padding: 1.4rem 1.8rem;
+    margin: 1.8rem 0;
+    display: flex;
+    gap: 1.2rem;
+    align-items: flex-start;
+}
+.fact-box i { color: var(--primary-purple); font-size: 1.5rem; flex-shrink: 0; margin-top: .1rem; }
+.fact-box p { font-size: .98rem; margin: 0; line-height: 1.7; }
+.fact-box p strong { color: var(--dark-purple); }
+
+/* Gyakorlatrács */
+.exercises-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.6rem;
+    margin: 2rem 0 3rem;
+}
+.exercise-card {
+    border: 2px solid var(--border);
+    border-radius: 14px;
+    padding: 1.6rem;
+    background: #fff;
+    box-shadow: 0 2px 10px rgba(0,0,0,.05);
+    transition: transform .3s, box-shadow .3s, border-color .3s;
+    position: relative;
+    overflow: hidden;
+}
+.exercise-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 4px;
+    height: 100%;
+    background: var(--gradient-2);
+    border-radius: 4px 0 0 4px;
+}
+.exercise-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 28px rgba(124,58,237,.2);
+    border-color: var(--light-purple);
+}
+.exercise-card h4 {
+    font-size: 1.1rem;
+    color: var(--dark-blue);
+    margin-bottom: .5rem;
+    padding-left: .4rem;
+    display: flex;
+    align-items: center;
+    gap: .6rem;
+}
+.exercise-card h4 i { color: var(--primary-purple); font-size: 1rem; }
+.exercise-level {
+    display: inline-block;
+    font-size: .72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .07em;
+    padding: .2rem .7rem;
+    border-radius: 20px;
+    margin-bottom: .8rem;
+}
+.level-kezdo    { background: #dcfce7; color: #16a34a; }
+.level-kozepes  { background: #fef9c3; color: #b45309; }
+.level-halado   { background: #fce7f3; color: #be185d; }
+.exercise-card p { font-size: .9rem; color: var(--text-muted); line-height: 1.6; padding-left: .4rem; }
+.exercise-muscles {
+    margin-top: .9rem;
+    padding-top: .9rem;
+    border-top: 1px solid var(--border);
+    font-size: .82rem;
+    color: var(--text-muted);
+    padding-left: .4rem;
+}
+.exercise-muscles span {
+    display: inline-block;
+    background: rgba(124,58,237,.1);
+    color: var(--primary-purple);
+    border-radius: 20px;
+    padding: .18rem .65rem;
+    font-size: .78rem;
+    margin: .2rem .2rem 0 0;
+}
+
+/* Tippek / hibák */
+.tips-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin: 2rem 0 3rem;
+}
+.tips-block {
+    border-radius: 16px;
+    padding: 2rem;
+}
+.tips-block.do {
+    background: #f0fdf4;
+    border: 2px solid #86efac;
+}
+.tips-block.dont {
+    background: #fff1f2;
+    border: 2px solid #fca5a5;
+}
+.tips-block h3 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 1.2rem;
+    display: flex;
+    align-items: center;
+    gap: .6rem;
+}
+.tips-block.do h3    { color: #16a34a; }
+.tips-block.dont h3  { color: #dc2626; }
+.tips-block ul { list-style: none; padding: 0; }
+.tips-block li {
+    padding: .55rem 0;
+    font-size: .95rem;
+    display: flex;
+    align-items: flex-start;
+    gap: .7rem;
+    border-bottom: 1px solid rgba(0,0,0,.06);
+    line-height: 1.5;
+}
+.tips-block li:last-child { border-bottom: none; }
+.tips-block.do   li::before { content: "✓"; color: #16a34a; font-weight: 700; flex-shrink: 0; }
+.tips-block.dont li::before { content: "✗"; color: #dc2626; font-weight: 700; flex-shrink: 0; }
+
+/* VIDEÓK */
+.videos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 2rem;
+    margin: 2rem 0 3rem;
+}
+.video-card {
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 4px 18px rgba(0,0,0,.1);
+    background: #000;
+    transition: transform .3s, box-shadow .3s;
+}
+.video-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 32px rgba(0,0,0,.2);
+}
+.video-wrap {
+    position: relative;
+    padding-bottom: 56.25%; /* 16:9 */
+    height: 0;
+    overflow: hidden;
+}
+.video-wrap iframe {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    border: none;
+}
+.video-label {
+    background: #111;
+    color: #fff;
+    padding: .85rem 1.2rem;
+    font-size: .9rem;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: .6rem;
+}
+.video-label i { color: #ff4444; }
+
+/* Kapcsolódó izomcsoportok */
+.related-section {
+    background: linear-gradient(135deg, rgba(37,99,235,.05), rgba(124,58,237,.05));
+    border-radius: 18px;
+    padding: 2.5rem;
+    margin-top: 3rem;
+    border: 2px solid var(--border);
+}
+.related-section h3 {
+    color: var(--dark-purple);
+    font-size: 1.3rem;
+    margin-bottom: 1.5rem;
+}
+.related-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+.related-link {
+    background: #fff;
+    border: 2px solid var(--light-purple);
+    border-radius: 10px;
+    padding: .7rem 1.3rem;
+    text-decoration: none;
+    color: var(--dark-blue);
+    font-weight: 500;
+    font-size: .95rem;
+    display: flex;
+    align-items: center;
+    gap: .6rem;
+    transition: all .25s;
+}
+.related-link:hover {
+    background: var(--primary-purple);
+    color: #fff;
+    border-color: var(--primary-purple);
+    transform: translateY(-2px);
+}
+.related-link i { color: var(--primary-purple); font-size: 1rem; }
+.related-link:hover i { color: #fff; }
+
+/* Források */
+.sources-section {
+    margin-top: 3rem;
+    margin-bottom: 1rem;
+}
+.sources-section h3 {
+    color: var(--dark-purple);
+    font-size: 1.3rem;
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: .7rem;
+}
+.sources-section h3 i { color: var(--primary-purple); }
+.sources-list {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1rem;
+}
+.sources-list li a {
+    display: flex;
+    align-items: flex-start;
+    gap: .9rem;
+    padding: 1rem 1.2rem;
+    border: 2px solid var(--border);
+    border-radius: 12px;
+    text-decoration: none;
+    color: var(--text-dark);
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(0,0,0,.04);
+    transition: all .25s;
+}
+.sources-list li a:hover {
+    border-color: var(--light-purple);
+    box-shadow: 0 4px 16px rgba(124,58,237,.15);
+    transform: translateY(-2px);
+}
+.sources-list li a i {
+    color: var(--primary-purple);
+    font-size: 1.2rem;
+    flex-shrink: 0;
+    margin-top: .15rem;
+}
+.sources-list li a .src-text strong {
+    display: block;
+    font-size: .97rem;
+    color: var(--dark-blue);
+    margin-bottom: .2rem;
+}
+.sources-list li a .src-text span {
+    font-size: .83rem;
+    color: var(--text-muted);
+    line-height: 1.5;
+}
+
+/* Reszponzív */
+@media (max-width: 900px) {
+    .muscle-hero { grid-template-columns: 1fr; }
+    .muscle-hero-img { max-height: 300px; }
+    .anatomy-split { grid-template-columns: 1fr; }
+    .tips-grid { grid-template-columns: 1fr; }
+    .breadcrumb { margin-top: 120px; padding: 12px 20px; }
+}
+@media (max-width: 600px) {
+    .muscle-hero { padding: 40px 20px; }
+    .muscle-hero-text h1 { font-size: 2.2rem; }
+    .container { padding: 30px 18px 60px; }
+    .hero-stats { gap: 1rem; }
+    .exercises-grid { grid-template-columns: 1fr; }
+    .videos-grid { grid-template-columns: 1fr; }
+}
